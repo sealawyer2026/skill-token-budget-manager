@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "default_budget": {
+    "monthly": 1000,
+    "currency": "CNY"
+  },
+  "alert_thresholds": {
+    "warning": 0.5,
+    "danger": 0.8,
+    "critical": 1.0
+  },
+  "supported_currencies": ["CNY", "USD"],
+  "storage": {
+    "data_dir": "./data",
+    "backup_interval_hours": 24
+  }
+}

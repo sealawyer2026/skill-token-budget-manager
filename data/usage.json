@@ -1,0 +1,12 @@
+[
+  {
+    "timestamp": "2026-03-28T09:18:24.840992",
+    "model": "gpt-4o",
+    "input_tokens": 5000,
+    "output_tokens": 2500,
+    "cost": 0.25,
+    "currency": "CNY",
+    "task_type": "code_generation",
+    "project": null
+  }
+]
